@@ -1,0 +1,6 @@
+{
+  "name": "Éclat Beauty Studio",
+  "description": "A luxury editorial makeup parlour and skin ritual atelier offering bridal glam, evening artistry, bespoke skin rituals, interactive transformations, and seamless private appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
